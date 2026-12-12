@@ -1,0 +1,7 @@
+User-agent: *
+Disallow:
+
+User-agent: OAI-SearchBot
+Allow: /
+
+Sitemap: https://settleloan.in/sitemap_index.xml

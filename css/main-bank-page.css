@@ -1,0 +1,610 @@
+.main-bank-page h1,
+.main-bank-page h2,
+.main-bank-page h3 {
+    font-size: 25px !important;
+}
+
+.main-bank-page p,
+.main-bank-page li {
+    font-size: 15px !important;
+}
+
+.main-bank-selection{
+    padding:50px 0;
+    background:#f6f8fc;
+}
+
+.main-bank-heading{
+    max-width:760px;
+    margin:0 auto 30px;
+    text-align:center;
+}
+
+.main-bank-heading span{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:8px 18px;
+    border-radius:50px;
+    background:#e8f1ff;
+    color:#198754;
+    font-size:14px;
+    font-weight:600;
+    text-transform:uppercase;
+    letter-spacing:.5px;
+    margin-bottom:18px;
+}
+
+.main-bank-heading h1,
+.main-bank-heading h2{
+    font-size:48px;
+    line-height:1.2;
+    color:#1d2433;
+    font-weight:700;
+    margin-bottom:18px;
+}
+
+.main-bank-heading p{
+    font-size:17px;
+    color:#667085;
+    line-height:1.8;
+    margin:0;
+}
+
+/*==============================
+GRID
+==============================*/
+.main-bank-card-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:35px;
+}
+
+/*==============================
+CARD
+==============================*/
+.main-bank-card{
+    position:relative;
+    background:#fff;
+    border:1px solid #e8edf5;
+    border-radius:24px;
+    overflow:hidden;
+    padding:38px 32px;
+    text-align:center;
+    transition:.35s;
+    box-shadow:0 10px 30px rgba(0,0,0,.05);
+}
+
+.main-bank-card:hover{
+    border-color:#d9e6ff;
+    box-shadow:0 24px 45px rgba(0,0,0,.10);
+}
+
+
+/*==============================
+LOGO
+==============================*/
+.main-bank-card-logo{
+    display: none !important; /* agar logo show krna hai to is display none ko remove krna hai */
+    height:55px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-bottom:28px;
+}
+
+.main-bank-card-logo img{
+    max-width:150px;
+    max-height:42px;
+    object-fit:contain;
+    border-radius: 4px;
+}
+
+/*==============================
+TITLE
+==============================*/
+.main-bank-card h3{
+    color:#1f2937;
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+/*==============================
+DESCRIPTION
+==============================*/
+.main-bank-card p{
+    font-size:15px;
+    color:#6b7280;
+    line-height:1.8;
+    min-height:25px;
+    margin-bottom:28px;
+}
+
+/*==============================
+BUTTON
+==============================*/
+.main-bank-card-btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    color:#198754;
+    font-size:15px;
+    font-weight:600;
+    transition:.3s;
+    padding: 10px 20px;
+    border: 2px solid var(--primary);
+    border-radius: 10px;
+}
+
+.main-bank-card-btn i{
+    font-size:13px;
+    transition:.3s;
+}
+
+.main-bank-card:hover .main-bank-card-btn{
+    color:#198754;
+}
+
+.main-bank-card:hover .main-bank-card-btn i{
+    transform:translateX(5px);
+}
+
+/*==============================
+HOVER LINE
+==============================*/
+.main-bank-card::before{
+    content:"";
+    position:absolute;
+    left:0;
+    top:0;
+    width:0;
+    height:4px;
+    background:#198754;
+    transition:.35s;
+}
+
+.main-bank-card:hover::before{
+    width:100%;
+}
+
+/*==============================
+FOCUS
+==============================*/
+.main-bank-card:focus-within{
+    border-color:#198754;
+}
+
+
+/*==================================================
+PART 2B-1
+SETTLEMENT GALLERY LAYOUT
+==================================================*/
+.main-bank-gallery{
+    padding:50px 0;
+    background:#ffffff;
+    overflow:hidden;
+    position:relative;
+}
+
+.main-bank-gallery-wrapper{
+    position:relative;
+    max-width:1280px;
+    margin:0px auto 0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    /* min-height:720px; */
+}
+
+/*=========================================
+SLIDER
+=========================================*/
+.main-bank-gallery-slider{
+    position:relative;
+    width:100%;
+    height:550px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    /* perspective:1800px; */
+    overflow:visible;
+}
+
+/*=========================================
+CARD
+=========================================*/
+.main-bank-gallery-card{
+    position:absolute;
+    width:360px;
+    transition:
+        transform .55s ease,
+        opacity .45s ease,
+        filter .45s ease;
+    transform-style:preserve-3d;
+    cursor:pointer;
+}
+
+.main-bank-gallery-card img{
+    width:100%;
+    display:block;
+    border-radius:18px;
+    background:#fff;
+    border:1px solid #ececec;
+    box-shadow:0 25px 55px rgba(0,0,0,.14);
+}
+
+/*=========================================
+BANK LABEL
+=========================================*/
+.main-bank-gallery-bank{
+    position:absolute;
+    left:18px;
+    top:18px;
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    background:rgba(255,255,255,.95);
+    backdrop-filter:blur(12px);
+    padding:9px 16px;
+    border-radius:30px;
+    font-size:14px;
+    font-weight:600;
+    color:#1f2937;
+    box-shadow:0 8px 20px rgba(0,0,0,.10);
+}
+
+.main-bank-gallery-bank img{
+    width:24px;
+    height:24px;
+    border-radius:50%;
+    object-fit:contain;
+    border:none;
+    box-shadow:none;
+}
+
+/*=========================================
+BOTTOM BAR
+=========================================*/
+.main-bank-gallery-info{
+    position:absolute;
+    left:22px;
+    right:22px;
+    bottom:22px;
+    background:rgba(255,255,255,.96);
+    backdrop-filter:blur(15px);
+    border-radius:14px;
+    padding:16px 18px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 15px 30px rgba(0,0,0,.10);
+}
+
+.main-bank-gallery-info h4{
+    margin:0;
+    font-size:17px;
+    color:#111827;
+    font-weight:700;
+}
+
+.main-bank-gallery-info p{
+    margin:5px 0 0;
+    font-size:13px !important;
+    color:#6b7280;
+    line-height:1.5;
+}
+
+/*=========================================
+VIEW BUTTON
+=========================================*/
+.main-bank-gallery-view{
+    width:48px;
+    height:48px;
+    border-radius:50%;
+    background:#198754;
+    color:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-shrink:0;
+    transition:.3s;
+}
+
+.main-bank-gallery-view i{
+    font-size:16px;
+}
+
+.main-bank-gallery-card:hover .main-bank-gallery-view{
+    transform:rotate(45deg);
+    color:#fff;
+}
+
+/*=========================================
+IMAGE HOVER
+=========================================*/
+.main-bank-gallery-card:hover img{
+    transform:translateY(-4px);
+}
+
+.main-bank-gallery-card img{
+    transition:.35s;
+}
+
+/*=========================================
+LOADING
+=========================================*/
+.main-bank-gallery-slider.loading{
+    opacity:.4;
+    pointer-events:none;
+}
+
+/*==================================================
+PART 2B-2
+3D EFFECT + ARROWS + DOTS + ANIMATION
+==================================================*/
+
+/*=========================================
+ACTIVE / PREVIOUS / NEXT
+=========================================*/
+.main-bank-gallery-card{
+    opacity:0;
+    pointer-events:none;
+}
+
+.main-bank-gallery-card.active{
+    transform:
+        translateX(0)
+        scale(1)
+        rotateY(0);
+    opacity:1;
+    z-index:20;
+    filter:none;
+    pointer-events:auto;
+}
+
+.main-bank-gallery-card.previous{
+    transform:
+        translateX(-290px)
+        scale(.82)
+        rotateY(28deg);
+    opacity:.45;
+    filter:blur(.4px);
+    z-index:10;
+}
+
+.main-bank-gallery-card.next{
+    transform:
+        translateX(290px)
+        scale(.82)
+        rotateY(-28deg);
+    opacity:.45;
+    filter:blur(.4px);
+    z-index:10;
+}
+
+.main-bank-gallery-card.hidden-left{
+    transform:
+        translateX(-520px)
+        scale(.65)
+        rotateY(38deg);
+    opacity:0;
+    z-index:1;
+}
+
+.main-bank-gallery-card.hidden-right{
+    transform:
+        translateX(520px)
+        scale(.65)
+        rotateY(-38deg);
+    opacity:0;
+    z-index:1;
+}
+
+
+/*=========================================
+ARROWS
+=========================================*/
+.main-bank-gallery-arrow{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    width:62px;
+    height:62px;
+    border:none;
+    border-radius:50%;
+    background:#fff;
+    color:#198754;
+    cursor:pointer;
+    z-index:40;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    box-shadow:0 18px 45px rgba(0,0,0,.12);
+    transition:.35s;
+}
+
+.main-bank-gallery-arrow.previous{
+    left:-10px;
+}
+
+.main-bank-gallery-arrow.next{
+    right:-10px;
+}
+
+.main-bank-gallery-arrow i{
+    font-size:20px;
+}
+
+.main-bank-gallery-arrow:hover{
+    background:#198754;
+    color:#fff;
+}
+
+/*=========================================
+CARD ANIMATION
+=========================================*/
+.main-bank-gallery-card.active img{
+    animation:mainBankZoom .5s ease;
+}
+
+@keyframes mainBankZoom{
+    from{
+        transform:scale(.92);
+        opacity:.5;
+    }
+
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+
+/*=========================================
+TABLET
+=========================================*/
+@media(max-width:992px){
+    .main-bank-card-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:25px;
+    }
+
+    .main-bank-heading h1,
+    .main-bank-heading h2{
+        font-size:40px;
+    }
+
+    .main-bank-gallery-slider{
+        height:450px;
+    }
+
+    .main-bank-gallery-card{
+        width:310px;
+    }
+
+    .main-bank-gallery-card.previous{
+        transform:
+            translateX(-200px)
+            scale(.78);
+    }
+
+    .main-bank-gallery-card.next{
+        transform:
+            translateX(200px)
+            scale(.78);
+    }
+}
+
+/*=========================================
+MOBILE
+=========================================*/
+@media(max-width:768px){
+    .main-bank-page h1,
+    .main-bank-page h2,
+    .main-bank-page h3 {
+        font-size: 22px !important;
+    }
+
+    .main-bank-page p,
+    .main-bank-page li {
+        font-size: 14px !important;
+    }
+
+    .main-bank-selection{
+        padding:50px 0;
+    }
+
+    .main-bank-card-grid{
+        grid-template-columns:1fr;
+    }
+
+    .main-bank-card{
+        padding:30px 24px;
+    }
+
+    .main-bank-heading h1,
+    .main-bank-heading h2{
+        font-size:34px;
+    }
+
+    .main-bank-heading p{
+        font-size:16px;
+    }
+
+    .main-bank-gallery{
+        padding:50px 0;
+    }
+
+    .main-bank-gallery-wrapper{
+        min-height:auto;
+    }
+
+    .main-bank-gallery-slider{
+        height:auto;
+        min-height:430px;
+    }
+
+    .main-bank-gallery-slider img{
+        width: auto;
+        max-height: 430px;
+        margin: auto;
+        display: block;
+        border-radius: 18px;
+        background: #fff;
+        border: 1px solid #ececec;
+        box-shadow: 0 25px 55px rgba(0,0,0,.14);
+    }
+
+    .main-bank-gallery-card{
+        width:88%;
+    }
+
+    .main-bank-gallery-card.previous,
+    .main-bank-gallery-card.next,
+    .main-bank-gallery-card.hidden-left,
+    .main-bank-gallery-card.hidden-right{
+        display:none;
+    }
+
+    .main-bank-gallery-arrow{
+        width:48px;
+        height:48px;
+    }
+
+    .main-bank-gallery-arrow.previous{
+        left:5px;
+    }
+
+    .main-bank-gallery-arrow.next{
+        right:5px;
+    }
+
+    .main-bank-gallery-info{
+        left:15px;
+        right:15px;
+        bottom:15px;
+        padding:14px;
+    }
+
+    .main-bank-gallery-info h4{
+        font-size:15px;
+    }
+
+    .main-bank-gallery-view{
+        width:42px;
+        height:42px;
+    }
+}
+
+@media (max-width: 576px) {
+    .main-bank-page h1,
+    .main-bank-page h2,
+    .main-bank-page h3 {
+        font-size: 18px !important;
+    }
+
+    .main-bank-page p,
+    .main-bank-page li {
+        font-size: 13px !important;
+    }
+}

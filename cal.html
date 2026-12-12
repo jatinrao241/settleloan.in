@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/responsive.css">
+<title>Clear Your Debts with Expert Loan Settlement Services - Settle Loan India</title>
+<link rel="canonical" href="https://settleloan.in/cal.html" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.9.4/Chart.js"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+<meta name="robots" content="index,follow">  
+</head>
+
+<body>
+
+<section class="calculator-section">
+<div class="container">
+<div class="row">
+<div class="section-title col-md-12 text-center"><h2>Settle Your Loans with Us</h2></div>
+
+<div class="col-md-6">
+<div class="rangeSlider">
+<div class="labelContent"><p>Your Credit Card Debt</p>
+<div class="data" id="CRmyValue">₹0</div>
+</div>
+<input type="range" id="CRRange" min="0" max="5000000" step="1000" value="0" style="background-size:0% 100%">
+</div>
+
+<div class="rangeSlider">
+<div class="labelContent"><p>Your Personal Loan Debt</p>
+<div class="data" id="PLmyValue">₹0</div>
+</div><input type="range" id="PLRange" min="0" max="5000000" step="1000" value="0" style="background-size:0% 100%">
+</div>
+
+<div class="rangeSlider">
+<div class="labelContent"><p>Months</p>
+<div class="data" id="MonthmyValue">6 Months</div>
+</div><input type="range" id="MonthRange" min="6" max="36" step="1" value="0" style="background-size:0% 100%"></div>
+<div class="switch-section">
+<p>Missed any EMI in the last 3 months?</p>
+<div class="missedEMI">
+<div class="form-check form-check-inline"><input type="radio" class="form-check-input" name="inlineRadioOptions" id="yes" value="Yes" checked=""><label class="form-check-label">Yes</label></div>
+<div class="form-check form-check-inline"><input type="radio" class="form-check-input" name="inlineRadioOptions" id="no" value="No"><label class="form-check-label">No</label></div>
+</div>
+</div>
+<div class="container">
+    <div class="row">
+<div class="col-md-6 text-center"><button type="button" class="btn btn-secondary calculator-btn mb-4" id="btnChart">Show my calculation</button></div>
+<div class="col-md-6 text-center"><a href="/contact-us.html" target="_blank"><button type="button" class="btn btn-secondary calculator-btn">Contact us</button></a></div>
+</div>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="chart-section">
+    <section class="spline_debt-graph-content__owmqL">
+    <div class="spline_debtcontainer__phDp0 spline_theme-white__cnPVr">
+    <canvas id="myChart" style="width:100%;max-width:700px"></canvas>
+    <section class="spline_graph-baseline__kY38_"></section>
+    </div>
+    
+    <section class="spline_debt-helper-text__nhv64">
+    <div class="spline_bubble-card__pcH2Z">
+    <p>Total Est. Savings</p>
+    <div class="primaryTxt spline_text-large___n7vg undefined" id="SavemyValue">₹0</div>
+    </div>
+    
+    <div class="spline_bubble-card__pcH2Z">
+    <p>Debt Free In</p>
+    <div class="spline_text-green___QKtv spline_text-large___n7vg" id="MmyValue">6<span class="spline_brand-text__tW_72"> Months</span></div>
+    </div>
+    
+    <div class="spline_bubble-card__pcH2Z">
+    <p>Monthly EMI</p>
+    <div class="spline_text-green___QKtv spline_text-large___n7vg" id="EMImyValue">₹0</div>
+    </div>
+    </section>
+    
+    <div class="helper-container">
+        <div class="paragraph-description">*Please note that this is based on past trends and is merely a broad estimate.  Settlement represents a win-win situation for the bank and you, given that you were unable to pay in full.</div>
+        <div class="paragraph-description">*Not all loans are eligible for settlement. We encourage you to pay all your loans on time in full. However, if you have financial difficulties Loan settlement can reduce your </div>
+        
+        <!--<div class="debt-content">You can save upto<span>&nbsp;</span><span class="debt-helper-text-style">40-60%*</span><span>&nbsp;</span>on your debt</div>-->
+        
+    <div class="debt-content">Financial burden <span class="debt-helper-text-style" style="font-size:20px;">significantly</span></div>
+    <div class="paragraph-description">*Your Loan Repayment without Settle Loan Program is calculated by assuming a minimum payment of 5% on Credit Card Dues and 13% interest on existing Personal loan outstanding. The estimated repayment of the total credit card debt is calculated at 45%.</div>
+    </div>
+    </section>
+</div>
+</div>
+
+
+</div>
+</div>
+</section>
+
+
+<script type="text/javascript" charset="utf-8">
+var myRange = document.querySelector('#PLRange');
+var myValue = document.querySelector('#PLmyValue');
+var myRangeCR = document.querySelector('#CRRange');
+var myValueCR = document.querySelector('#CRmyValue'); 
+var myRangeMonth = document.querySelector('#MonthRange');
+var myValueMonth = document.querySelector('#MonthmyValue');  
+var off = myRange.offsetWidth / (parseInt(myRange.max) - parseInt(myRange.min));
+var px =  ((myRange.valueAsNumber - parseInt(myRange.min)) * off) - (myValue.offsetParent.offsetWidth / 2);
+  myValue.parentElement.style.left = px + 'px';
+  myValue.parentElement.style.top = myRange.offsetHeight + 'px';
+  myValue.innerHTML = '₹'+myRange.value;
+  myRange.oninput =function(){
+
+    let px = ((myRange.valueAsNumber - parseInt(myRange.min)) * off) - (myValue.offsetWidth / 2);
+
+    myValue.innerHTML = '₹'+myRange.value
+
+    myValue.parentElement.style.left = px + 'px';
+
+ 
+
+  };
+var offCR = myRangeCR.offsetWidth / (parseInt(myRangeCR.max) - parseInt(myRangeCR.min));
+var pxCR =  ((myRangeCR.valueAsNumber - parseInt(myRangeCR.min)) * offCR) - (myRangeCR.offsetParent.offsetWidth / 2);
+ myValueCR.parentElement.style.left = pxCR + 'px';
+ myValueCR.parentElement.style.top = myRangeCR.offsetHeight + 'px';
+  myValueCR.innerHTML = '₹'+myRangeCR.value;
+  myRangeCR.oninput =function(){
+    let pxCR = ((myRangeCR.valueAsNumber - parseInt(myRangeCR.min)) * offCR) - (myValueCR.offsetWidth / 2);
+    myValueCR.innerHTML = '₹'+myRangeCR.value
+    myValueCR.parentElement.style.left = pxCR + 'px';
+};
+var offMonth = myRangeMonth.offsetWidth / (parseInt(myRangeMonth.max) - parseInt(myRangeMonth.min));
+var pxMonth =  ((myRangeMonth.valueAsNumber - parseInt(myRangeMonth.min)) * offMonth) - (myRangeMonth.offsetParent.offsetWidth / 2);
+myValueMonth.parentElement.style.left = pxMonth + 'px';
+myValueMonth.parentElement.style.top = myRangeMonth.offsetHeight + 'px';
+myValueMonth.innerHTML = myRangeMonth.value + ' Months';
+myRangeMonth.oninput =function(){
+let pxMonth = ((myRangeMonth.valueAsNumber - parseInt(myRangeMonth.min)) * offMonth) - (myValueMonth.offsetWidth / 2);
+myValueMonth.innerHTML = +myRangeMonth.value+ ' Months';
+myValueMonth.parentElement.style.left = pxMonth + 'px';
+};
+ 
+var xValues = ["CC Without SL", "CC With SL", "PL Without SL", "PL With SL", "Overall without SL", "Overall with SL"];
+var yValues = [0, 0, 0, 0, 0, 0];
+var barColors = ["red", "green","Red","green","Red","green"];
+$(document).ready(function() {
+  $("#btnChart").click(function(){
+     reload_cart();
+    }); 
+});
+
+function reload_cart() {
+	var a=(parseInt(myRangeCR.value)+parseInt(myRange.value))/2;
+	var EMI=parseInt(a)/parseInt(myRangeMonth.value);
+	SavemyValue.innerHTML = '₹'+a;
+	MmyValue.innerHTML = parseInt(myRangeMonth.value) +" Months"; 
+	EMImyValue.innerHTML = parseInt(EMI); 
+	var xValues = ["CC without SL", "CC with SL", "PL Without SL", "PL With SL"];
+	var yValues = [parseInt(myRangeCR.value), (parseInt(myRangeCR.value)/2), parseInt(myRange.value), (parseInt(myRange.value)/2)];
+	
+	//var barColors = ["blue", "green","blue","green","blue","green"];
+	
+var myChart = null;
+if (myChart != null) 
+    myChart.destroy();
+myChart = new Chart("myChart", {
+  type: "bar",
+  data: {
+    labels: xValues,
+    datasets: [{
+     // backgroundColor: barColors,
+      backgroundColor: [
+      'rgba(255, 99, 132, 0.5)',
+       'rgba(54, 162, 235, 0.5)',
+      'rgba(255, 99, 132, 0.5)',
+       'rgba(54, 162, 235, 0.5)'
+    ],
+    borderColor: [
+      'rgb(255, 99, 132)',
+      'rgb(255, 159, 64)',
+      'rgb(255, 99, 132)',
+      'rgb(255, 159, 64)'
+    ],
+    borderWidth: 0,
+    data: yValues
+    }]
+  },
+  options: {
+    legend: {display: false},
+    title: {
+      display: false,
+      text: "Settle Loan Plan"
+    },
+     scales: {
+          xAxes: [{ 
+                gridLines: {
+                    display: false,
+                },
+                ticks: {
+                  fontColor: "#CCC", // this here
+                },
+            }],
+        yAxes: [{
+            gridLines: {
+                    display: false,
+                },
+            ticks: {
+                beginAtZero: true, 
+                fontColor: "#CCC", // this here
+            }
+        }]
+    },
+    tooltips: {
+            enabled: false
+        }
+  }
+});
+}
+</script>
+<script src="/js/jquery.min.js"></script>
+<script src="/js/popper.min.js"></script>
+<script src="/js/bootstrap.min.js"></script>
+<script src="/js/jquery.meanmenu.js"></script>
+<script src="/js/jquery.magnific-popup.min.js"></script>
+<script src="/js/jquery.appear.js"></script>
+<script src="/js/odometer.min.js"></script>
+<script src="/js/jquery.ajaxchimp.min.js"></script>
+<script src="/js/jquery.nice-select.min.js"></script>
+
+
+</body></html>
